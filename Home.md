@@ -1,6 +1,8 @@
 # Sound examples
 Here are some examples of qmusic synthesis:
 
+## [FM electric piano)](https://www.youtube.com/watch?v=VFPSr76erho)
+[![Triangular wave](http://img.youtube.com/vi/VFPSr76erho/0.jpg)](http://www.youtube.com/watch?v=VFPSr76erho "FM electric piano")
 ## [Triangular wave (limited bandpass)](https://www.youtube.com/watch?v=rtF2GgkIYls)
 [![Triangular wave](http://img.youtube.com/vi/rtF2GgkIYls/0.jpg)](http://www.youtube.com/watch?v=rtF2GgkIYls "Triangular wave")
 ## [Hammond organ](https://www.youtube.com/watch?v=hDLjTNJe040)
